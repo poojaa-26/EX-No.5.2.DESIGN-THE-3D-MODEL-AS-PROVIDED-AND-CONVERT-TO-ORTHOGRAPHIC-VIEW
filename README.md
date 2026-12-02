@@ -50,7 +50,8 @@ Step 5: Assembling the components Set the components to 'Ground To Parent
 
 <img width="750" height="648" alt="image" src="https://github.com/user-attachments/assets/05b6e68a-ae73-4f03-8ecd-1fcba075b154" />
 
-<img width="765" height="525" alt="image" src="https://github.com/user-attachments/assets/38979e78-70e2-4c50-a186-22150b658099" />
+<img width="1007" height="707" alt="image" src="https://github.com/user-attachments/assets/0e393aee-f117-4c6e-8fca-d889311816eb" />
+
 
 
 ## RESULT:
